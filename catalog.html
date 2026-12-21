@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Услуги и цены — Велошаг</title>
+  <meta name="description" content="Цены и сроки обслуживания и ремонта велосипеда. Переходы к услугам по категориям.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>Велошаг</a>
+      <nav class="site-nav" aria-label="Основное меню">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link site-nav__link--active" href="catalog.html" aria-current="page">Услуги</a></li>
+          <li><a class="site-nav__link" href="order.html">Запись</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container page-intro">
+      <h1>Услуги и цены</h1>
+      <p>Сроки и цены указаны за работу. Запчасти оплачиваются отдельно после согласования.</p>
+    </div>
+
+    <div class="container catalog section">
+      <aside class="catalog__aside" aria-labelledby="categories-title">
+        <h2 id="categories-title">Категории</h2>
+        <nav class="category-nav" aria-label="Категории услуг">
+          <a href="#maintenance">Обслуживание <span aria-hidden="true">↓</span></a>
+          <a href="#repairs">Ремонт <span aria-hidden="true">↓</span></a>
+        </nav>
+        <h3 class="catalog__note-title">Быстрые ссылки</h3>
+        <ul class="catalog__quick-links">
+          <li><a href="product.html#checkup">Осмотр до 30 минут</a></li>
+          <li><a href="product.html#wheel">Работа от 500 ₽</a></li>
+        </ul>
+      </aside>
+
+      <div class="catalog__groups">
+        <section id="maintenance" aria-labelledby="maintenance-title">
+          <h2 id="maintenance-title">Обслуживание</h2>
+          <div class="product-grid product-grid--catalog">
+          <article class="product-card product-card--featured">
+            <span class="product-card__badge">Популярное</span>
+            <p class="product-card__category">Обслуживание</p>
+            <h3 class="product-card__title">Сезонное ТО</h3>
+            <p class="product-card__description">Проверим основные узлы, настроим тормоза и передачи, очистим и смажем цепь.</p>
+            <div class="product-card__facts">
+              <strong class="product-card__price">2 900 ₽</strong>
+              <span>1–2 часа</span>
+            </div>
+            <a class="text-link product-card__link" href="product.html#season" aria-label="Подробнее: Сезонное ТО">Подробнее <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="product-card">
+            <p class="product-card__category">Обслуживание</p>
+            <h3 class="product-card__title">Диагностика</h3>
+            <p class="product-card__description">Проверим износ деталей и люфты, составим список работ и посчитаем смету.</p>
+            <div class="product-card__facts">
+              <strong class="product-card__price">700 ₽</strong>
+              <span>до 30 минут</span>
+            </div>
+            <a class="text-link product-card__link" href="product.html#checkup" aria-label="Подробнее: Диагностика">Подробнее <span aria-hidden="true">↗</span></a>
+          </article>
+          </div>
+        </section>
+        <section id="repairs" aria-labelledby="repairs-title">
+          <h2 id="repairs-title">Ремонт</h2>
+          <div class="product-grid product-grid--catalog">
+          <article class="product-card">
+            <p class="product-card__category">Ремонт</p>
+            <h3 class="product-card__title">Настройка тормозов</h3>
+            <p class="product-card__description">Отрегулируем положение колодок и ход ручек, проверим работу тормозов.</p>
+            <div class="product-card__facts">
+              <strong class="product-card__price">от 800 ₽</strong>
+              <span>от 30 минут</span>
+            </div>
+            <a class="text-link product-card__link" href="product.html#brakes" aria-label="Подробнее: Настройка тормозов">Подробнее <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="product-card">
+            <p class="product-card__category">Ремонт</p>
+            <h3 class="product-card__title">Замена камеры</h3>
+            <p class="product-card__description">Снимем колесо, проверим покрышку изнутри и установим новую камеру.</p>
+            <div class="product-card__facts">
+              <strong class="product-card__price">от 500 ₽</strong>
+              <span>от 20 минут</span>
+            </div>
+            <a class="text-link product-card__link" href="product.html#wheel" aria-label="Подробнее: Замена камеры">Подробнее <span aria-hidden="true">↗</span></a>
+          </article>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner" id="contacts">
+      <div>
+        <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>Велошаг</a>
+        <p>Учебный сайт веломастерской</p>
+      </div>
+      <nav class="site-footer__links" aria-label="Ссылки в подвале">
+        <a href="index.html#advantages">Преимущества</a>
+        <a href="index.html#popular">Популярные услуги</a>
+        <a href="contacts.html">Как связаться</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты — Велошаг</title>
+  <meta name="description" content="Контактная информация учебной веломастерской Велошаг и ответы на вопросы о визите.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>Велошаг</a>
+      <nav class="site-nav" aria-label="Основное меню">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Услуги</a></li>
+          <li><a class="site-nav__link" href="order.html">Запись</a></li>
+          <li><a class="site-nav__link site-nav__link--active" href="contacts.html" aria-current="page">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container page-intro">
+      <h1>Контакты</h1>
+      <p>«Велошаг» — вымышленная мастерская. График и схема визита приведены для примера.</p>
+    </div>
+
+    <div class="container contact-layout section">
+      <section class="info-panel" aria-labelledby="contact-title">
+        <h2 id="contact-title">Веломастерская «Велошаг»</h2>
+        <dl class="contact-list">
+          <dt>Район</dt>
+          <dd>Москва, район метро «Сокол»</dd>
+          <dt>График</dt>
+          <dd>Вт–Пт 11:00–20:00<br>Сб–Вс 10:00–18:00<br>Понедельник — выходной</dd>
+          <dt>Запись</dt>
+          <dd>Через форму на сайте</dd>
+        </dl>
+        <a class="button" href="order.html">Открыть форму</a>
+      </section>
+
+      <section class="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">Частые вопросы</h2>
+        <details class="faq__item">
+          <summary>Можно приехать без записи?</summary>
+          <p>Лучше записаться заранее, чтобы согласовать время осмотра.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Запчасти включены в цену?</summary>
+          <p>Цены указаны за работу. Стоимость деталей обсуждается после осмотра.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Что выбрать, если я не знаю причину поломки?</summary>
+          <p>Начните с <a href="product.html#checkup">диагностики</a> и опишите, когда проявляется проблема.</p>
+        </details>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner" id="contacts">
+      <div>
+        <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>Велошаг</a>
+        <p>Учебный сайт веломастерской</p>
+      </div>
+      <nav class="site-footer__links" aria-label="Ссылки в подвале">
+        <a href="index.html#advantages">Преимущества</a>
+        <a href="index.html#popular">Популярные услуги</a>
+        <a href="contacts.html">Как связаться</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

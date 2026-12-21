@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Подробно об услугах — Велошаг</title>
+  <meta name="description" content="Состав сезонного ТО, диагностики, настройки тормозов и замены камеры, цены и сроки работ.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>Велошаг</a>
+      <nav class="site-nav" aria-label="Основное меню">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link site-nav__link--active" href="catalog.html" aria-current="location">Услуги</a></li>
+          <li><a class="site-nav__link" href="order.html">Запись</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container page-intro page-intro--compact">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a>
+        <span aria-hidden="true">/</span>
+        <a href="catalog.html">Услуги</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Подробнее</span>
+      </nav>
+    </div>
+
+    <section class="container service-layout" id="season" aria-labelledby="season-title">
+      <img class="workshop-photo" src="images/workshop.webp" width="1440" height="960" alt="Зелёный городской велосипед закреплён на стойке в мастерской">
+      <div>
+        <p class="eyebrow">Обслуживание</p>
+        <h1 id="season-title">Сезонное ТО</h1>
+        <p>Комплекс работ для велосипеда после зимнего хранения или перед регулярными поездками.</p>
+        <p class="service-layout__price">2 900 ₽ <span>· 1–2 часа</span></p>
+        <div class="actions">
+          <a class="button" href="order.html">Записаться на ТО</a>
+          <button class="button button--outline" type="button" id="show-preparation">Что взять с собой?</button>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="modal" id="preparation" aria-labelledby="preparation-title">
+      <h2 id="preparation-title">Что взять с собой?</h2>
+      <p>Привезите велосипед и ключ от замка. Если проблема возникает только в движении, опишите, при какой передаче или скорости она появляется.</p>
+      <form method="dialog">
+        <button class="button" type="submit" autofocus>Понятно</button>
+      </form>
+    </dialog>
+
+    <section class="container section" aria-labelledby="service-table-title">
+      <h2 id="service-table-title">Что входит в сезонное ТО</h2>
+      <table class="service-table">
+        <caption>Сравнение сезонного ТО и диагностики</caption>
+        <thead>
+          <tr><th scope="col">Работа</th><th scope="col">Диагностика</th><th scope="col">Сезонное ТО</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Осмотр узлов и проверка люфтов</th><td>Входит</td><td>Входит</td></tr>
+          <tr><th scope="row">Настройка тормозов и передач</th><td>Отдельно</td><td>Входит</td></tr>
+          <tr><th scope="row">Очистка и смазка цепи</th><td>Отдельно</td><td>Входит</td></tr>
+          <tr><th scope="row">Цена работы</th><td>700 ₽</td><td>2 900 ₽</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section section--tinted" aria-labelledby="other-services-title">
+      <div class="container">
+        <h2 id="other-services-title">Другие работы</h2>
+        <div class="product-grid">
+          <article class="product-card" id="checkup">
+            <p class="product-card__category">Обслуживание</p>
+            <h3 class="product-card__title">Диагностика</h3>
+            <p class="product-card__description">Подходит, если появился посторонний звук или вы хотите проверить велосипед перед покупкой. Смотрим состояние трансмиссии, тормозов, колёс и подшипников.</p>
+            <div class="product-card__facts">
+              <strong class="product-card__price">700 ₽</strong>
+              <span>до 30 минут</span>
+            </div>
+            <a class="text-link" href="order.html" aria-label="Записаться: Диагностика">Записаться <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="product-card" id="brakes">
+            <p class="product-card__category">Ремонт</p>
+            <h3 class="product-card__title">Настройка тормозов</h3>
+            <p class="product-card__description">Проверяем износ колодок, регулируем натяжение троса на механических тормозах и центруем калипер или колодки. Замена деталей и прокачка гидравлики согласуются отдельно.</p>
+            <div class="product-card__facts">
+              <strong class="product-card__price">от 800 ₽</strong>
+              <span>от 30 минут</span>
+            </div>
+            <a class="text-link" href="order.html" aria-label="Записаться: Настройка тормозов">Записаться <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="product-card" id="wheel">
+            <p class="product-card__category">Ремонт</p>
+            <h3 class="product-card__title">Замена камеры</h3>
+            <p class="product-card__description">Меняем камеру после прокола и проверяем, не осталось ли в покрышке стекла или другого мусора. Новая камера оплачивается отдельно.</p>
+            <div class="product-card__facts">
+              <strong class="product-card__price">от 500 ₽</strong>
+              <span>от 20 минут</span>
+            </div>
+            <a class="text-link" href="order.html" aria-label="Записаться: Замена камеры">Записаться <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner" id="contacts">
+      <div>
+        <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>Велошаг</a>
+        <p>Учебный сайт веломастерской</p>
+      </div>
+      <nav class="site-footer__links" aria-label="Ссылки в подвале">
+        <a href="index.html#advantages">Преимущества</a>
+        <a href="index.html#popular">Популярные услуги</a>
+        <a href="contacts.html">Как связаться</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
